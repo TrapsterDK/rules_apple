@@ -7,6 +7,7 @@ licenses(["notice"])
 py_binary(
     name = "plisttool",
     srcs = ["plisttool.py"],
+    legacy_create_init = False,
     python_version = "PY3",
     srcs_version = "PY3",
     visibility = [

@@ -7,6 +7,7 @@ licenses(["notice"])
 py_binary(
     name = "bundletool",
     srcs = ["bundletool.py"],
+    legacy_create_init = False,
     python_version = "PY3",
     srcs_version = "PY3",
     visibility = [
@@ -28,6 +29,7 @@ py_library(
 py_binary(
     name = "bundletool_experimental",
     srcs = ["bundletool_experimental.py"],
+    legacy_create_init = False,
     python_version = "PY3",
     srcs_version = "PY3",
     visibility = [

@@ -7,6 +7,7 @@ licenses(["notice"])
 py_binary(
     name = "xcframework_processor_tool",
     srcs = ["xcframework_processor_tool.py"],
+    legacy_create_init = False,
     python_version = "PY3",
     srcs_version = "PY3",
     visibility = [

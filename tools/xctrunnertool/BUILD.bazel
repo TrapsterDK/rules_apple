@@ -12,6 +12,7 @@ py_binary(
     name = "run",
     srcs = ["run.py"],
     imports = ["."],
+    legacy_create_init = False,
     visibility = ["//visibility:public"],
     deps = [":lib"],
 )

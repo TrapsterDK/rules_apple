@@ -9,6 +9,7 @@ py_binary(
         "__init__.py",
         "clangrttool.py",
     ],
+    legacy_create_init = False,
     python_version = "PY3",
     srcs_version = "PY3",
     visibility = [

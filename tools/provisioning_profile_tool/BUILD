@@ -5,6 +5,7 @@ licenses(["notice"])
 py_binary(
     name = "provisioning_profile_tool",
     srcs = ["provisioning_profile_tool.py"],
+    legacy_create_init = False,
     python_version = "PY3",
     srcs_version = "PY3",
     visibility = [

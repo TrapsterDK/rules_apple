@@ -3,6 +3,7 @@ load("@rules_python//python:py_binary.bzl", "py_binary")
 py_binary(
     name = "local_provisioning_profile_finder",
     srcs = ["local_provisioning_profile_finder.py"],
+    legacy_create_init = False,
     python_version = "PY3",
     srcs_version = "PY3",
     # Used by the rule implementations, so it needs to be public; but

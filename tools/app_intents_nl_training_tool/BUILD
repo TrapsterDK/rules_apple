@@ -8,6 +8,7 @@ py_binary(
     name = "app_intents_nl_training_tool",
     srcs = ["app_intents_nl_training_tool.py"],
     env = binary_env.common_python_utf8_env(),
+    legacy_create_init = False,
     python_version = "PY3",
     srcs_version = "PY3",
     visibility = [

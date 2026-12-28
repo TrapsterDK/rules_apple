@@ -5,6 +5,7 @@ licenses(["notice"])
 py_binary(
     name = "json_tool",
     srcs = ["json_tool.py"],
+    legacy_create_init = False,
     python_version = "PY3",
     srcs_version = "PY3",
     visibility = [

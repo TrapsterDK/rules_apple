@@ -99,6 +99,7 @@ exports_files([
 py_binary(
     name = "simulator_creator",
     srcs = ["simulator_creator.py"],
+    legacy_create_init = False,
     python_version = "PY3",
     srcs_version = "PY3",
     # Used by the rule implementations, so it needs to be public; but

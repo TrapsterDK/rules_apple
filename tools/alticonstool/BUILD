@@ -5,6 +5,7 @@ licenses(["notice"])
 py_binary(
     name = "alticonstool",
     srcs = ["alticonstool.py"],
+    legacy_create_init = False,
     srcs_version = "PY3",
     # Used by the rule implementations, so it needs to be public; but
     # should be considered an implementation detail of the rules and
